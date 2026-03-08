@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Minecraft Sunucu</title>
+</head>
+
+<body>
+
+<h1>Sunucuma Hoşgeldin</h1>
+<p>VIP paketler yakında!</p>
+
+<div id="cookieBox">
+<h3>Çerezleri kullanıyoruz</h3>
+<p>Site deneyimini geliştirmek için çerez kullanıyoruz.</p>
+<button onclick="acceptCookies()">Kabul Et</button>
+</div>
+
+<style>
+#cookieBox{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#111;
+color:white;
+padding:20px;
+border-radius:10px;
+}
+</style>
+
+<script>
+function acceptCookies(){
+document.getElementById("cookieBox").style.display="none";
+localStorage.setItem("cookiesAccepted", "true");
+}
+
+if(localStorage.getItem("cookiesAccepted")){
+document.getElementById("cookieBox").style.display="none";
+}
+</script>
+
+</body>
+</html>
